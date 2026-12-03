@@ -10,4 +10,4 @@
 | 4 | 首批企业系统 | 文档源、工单系统、数据库、内部 API | 首个场景为 A 时，只需文档源 + SSO | 业务对接人 | 第 1 周周五 | 待决 |
 | 5 | 身份与权限 | OIDC / SAML；文档权限模型 | OIDC；文档 ACL 以用户组表达，摄取时同步 | 安全工程师 | 第 2 周周二 | 待决 |
 | 6 | 团队与周期 | 可投入人数、期望上线时间 | 按计划书 §15 约 6–7 人 | 管理层 | 第 1 周周五 | 待决 |
-| 7 | CI 平台 | GitLab CI / GitHub Actions / 其他 | 与企业现有平台一致；仓库已提供与平台无关的 `make check` | SRE | 第 2 周周五 | 待决 |
+| 7 | CI 平台 | GitLab CI / GitHub Actions / 其他 | **已决定：GitHub Actions**（代码托管在 GitHub）；工作流 `.github/workflows/ci.yml` 运行 `make lint` / `typecheck` / `test` | SRE | 2026-12-03 | ✅ 已决 |
