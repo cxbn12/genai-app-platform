@@ -11,9 +11,9 @@
 | 2 | 数据分级与模型路由规则 | [02-data-classification.md](02-data-classification.md) | 安全工程师 | 草案（待合规确认） |
 | 3 | 基线测量方案与结果 | [03-baseline-measurement.md](03-baseline-measurement.md) | 评测工程师 | 方案已定，待采集 |
 | 4 | 架构评审 | [04-architecture-review.md](04-architecture-review.md) | AI 架构师 | 待评审 |
-| 5 | 待确认事项 | [05-open-decisions.md](05-open-decisions.md) | 项目负责人 | 6 + 1 项待决 |
+| 5 | 待确认事项 | [05-open-decisions.md](05-open-decisions.md) | 项目负责人 | 1 项已决（CI），6 项待决 |
 | 6 | 架构决策记录（ADR） | [../adr/](../adr/) | AI 架构师 | 6 份，状态 Proposed |
-| 7 | 仓库骨架、平台契约与 CI 检查 | 仓库根目录、`platform/gap/` | GenAI 工程师 | 完成（`make check` 通过） |
+| 7 | 仓库骨架、平台契约与 CI 检查 | 仓库根目录、`platform/gap/`、`.github/workflows/ci.yml` | GenAI 工程师 | 完成（GitHub Actions 运行 `make check` 各项） |
 
 ## 两周安排（建议）
 
