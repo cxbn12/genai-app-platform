@@ -1,0 +1,8 @@
+# CI eval gates (project plan §9). Any miss blocks the merge request.
+schema_valid_rate: 1.00          # structured output must always validate
+critical_cases_pass_rate: 1.00   # every case marked critical must pass
+core_metric_min_delta: -0.01     # core metrics may drop at most 1 pp vs. production
+cost_per_request_max_ratio: 1.20 # vs. baseline
+p95_latency_max_ratio: 1.20      # vs. baseline
+core_metrics:
+  kb_assistant: [faithfulness, citation_accuracy, answer_relevance]

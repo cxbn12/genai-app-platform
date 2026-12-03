@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+.env
+*.local.*
+.DS_Store
+# eval recordings may contain production-derived data: only anonymised fixtures are committed
+evals/recordings/**/raw/
